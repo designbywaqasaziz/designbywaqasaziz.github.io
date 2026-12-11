@@ -10,7 +10,7 @@
   --green: #39E600;        /* electric green */
   --green-dim: #2bb800;
   --paper: #F7F8F5;        /* off-white */
-  --sage: #748078;         /* muted green-gray */
+  --sage: #7f8c83;         /* muted green-gray */
   --sage-soft: #a7b3a9;
 
   --bg: var(--ink);
@@ -161,7 +161,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: translateY(0); }
 .btn-primary { background: var(--green); color: #04140a; }
-.btn-primary:hover { background: #4dff1f; }
+.btn-primary:hover { background: #4dff1f; color: #04140a; }
 .btn-ghost { border-color: var(--line-strong); color: var(--text); background: transparent; }
 .btn-ghost:hover { border-color: var(--green); color: var(--green); }
 .btn-dark { background: #0b120d; color: var(--paper); }
@@ -192,7 +192,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
   line-height: 1; display: flex; flex-direction: column; gap: 0.15rem;
 }
 .brand-text small {
-  font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.24em;
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.16em;
   color: var(--text-mute); text-transform: uppercase;
 }
 .site-nav ul { display: flex; gap: 2rem; }
@@ -307,7 +307,7 @@ main { padding-top: var(--header-h); }
 .work-card .card-desc { font-size: 0.9rem; line-height: 1.55; color: var(--text-mute); margin-top: 0.7rem; }
 .work-card .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .work-card .tag {
-  font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase;
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--text-mute); border: 1px solid var(--line); padding: 0.28rem 0.7rem; border-radius: 999px;
 }
 .work-card .go {
@@ -388,7 +388,7 @@ main { padding-top: var(--header-h); }
 .price small { font-family: var(--font-body); font-size: 0.8rem; color: var(--text-mute); display: block; letter-spacing: 0; font-weight: 400; }
 
 /* ---------- 12. FAQ accordion ---------- */
-.faq-list { border-top: 1px solid var(--line); max-width: 52rem; }
+.faq-list { border-top: 1px solid var(--line); max-width: 52rem; padding-top: 0.75rem; }
 .faq-item { border-bottom: 1px solid var(--line); }
 .faq-q {
   width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem;
