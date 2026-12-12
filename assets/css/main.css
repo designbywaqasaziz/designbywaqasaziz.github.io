@@ -999,3 +999,12 @@ button.thumb img { display: block; }
 .marquee-track{justify-content:center}
 .marquee-group:nth-child(2){display:none}
 .marquee-group{justify-content:center;padding-right:0}
+
+/* Professional polish (2026-12-12) */
+body{letter-spacing:.002em}
+.lead{line-height:1.65}
+.section-head{margin-bottom:clamp(2.2rem,4vw,3.6rem)}
+.work-card,.product-card{transition:transform .35s var(--ease),border-color .35s var(--ease)}
+.work-card:hover,.product-card:hover{transform:translateY(-4px)}
+.btn{letter-spacing:.01em}
+footer{border-top:1px solid var(--line)}

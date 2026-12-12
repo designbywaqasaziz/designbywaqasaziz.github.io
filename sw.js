@@ -1,16 +1,16 @@
 /* Waqas Aziz portfolio PWA service worker.
-   v16: HTML is network-first (no stale pages), static CSS/JS is
+   v17: HTML is network-first (no stale pages), static CSS/JS is
    stale-while-revalidate, images are cache-first only when small
    (large case photos stay out of the cache) with a capped image cache. */
-const CACHE = 'waqas-aziz-v16';
-const IMAGE_CACHE = 'waqas-aziz-images-v16';
+const CACHE = 'waqas-aziz-v17';
+const IMAGE_CACHE = 'waqas-aziz-images-v17';
 const MAX_IMAGE_CACHE_ENTRIES = 60;
 const MAX_CACHED_IMAGE_BYTES = 400 * 1024;
 const CORE = [
   '/',
   '/index.html',
   '/manifest.webmanifest',
-  '/assets/css/main.css',
+  '/assets/css/main.min.css',
   '/assets/js/main.js',
   '/assets/js/config.js',
   '/assets/img/icon-192.png',
