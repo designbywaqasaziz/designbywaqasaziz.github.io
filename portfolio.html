@@ -173,6 +173,19 @@ footer a:hover{color:var(--green)}
  html{scroll-behavior:auto}
  *{transition:none!important}
 }
+
+/* Flip card front fix, 2027-01-01: image oopar, text neeche alag solid band mein, overlap khatam */
+.face{display:flex;flex-direction:column;background:#0c120e}
+.face>img{width:100%;height:60%;flex:0 0 60%;object-fit:cover;object-position:center;display:block}
+.face .cap{position:static;flex:1 1 auto;background:linear-gradient(180deg,#0e1d11,#08120a);border-top:2px solid rgba(20,234,46,.5);padding:18px 24px;display:flex;flex-direction:column;justify-content:center}
+.face .num{align-self:flex-start;color:#fff;background:rgba(20,234,46,.13);border:1px solid rgba(20,234,46,.55);border-radius:999px;padding:6px 14px;font-size:12px;font-weight:800;letter-spacing:2.2px}
+.face h3{font-size:29px;line-height:1.12;margin-top:7px}
+.face .flip-hint{margin-top:7px}
+@media(max-width:700px){
+ .face>img{height:58%;flex-basis:58%}
+ .face .cap{padding:16px 20px}
+ .face h3{font-size:27px}
+}
 </style></head><body>
 <header><a class="logo" href="index.html">WAQAS <span>AZIZ</span></a>
 <nav><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="shop.html">Shop</a><a href="faq.html">FAQ</a></nav>
